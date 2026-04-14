@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    tools:context=".settings_activity"
+    android:layout_width="378px"
+    android:layout_height="640px"
+    android:background="@color/fon">
+    <TableRow
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="23px"
+        android:layout_marginBottom="80px"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="123px"
+            android:layout_height="28px"
+            android:layout_weight="1"
+            android:text="@string/nas"
+            android:textColor="@color/white"
+            android:textSize="24px"
+            android:textStyle="bold"
+            android:paddingLeft="20px"/>
+        <ImageView
+            android:layout_width="56px"
+            android:layout_height="56px"
+            android:src="@drawable/avatar"
+            android:layout_marginRight="19px"/>
+    </TableRow>
+    <TableRow
+        android:layout_width="296px"
+        android:layout_height="26px"
+        android:layout_marginBottom="20px"
+        android:backgroundTint="@color/white"
+        android:layout_marginLeft="35px"
+        android:layout_marginRight="47px">
+
+        <TextView
+            android:layout_width="280px"
+            android:layout_height="26px"
+            android:text="@string/prof"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+        <TextView
+            android:layout_width="10px"
+            android:layout_height="20px"
+            android:text="@string/str"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+
+    </TableRow>
+    <TableRow
+        android:layout_width="295px"
+        android:layout_height="26px"
+        android:layout_marginBottom="20px"
+        android:backgroundTint="@color/white"
+        android:orientation="horizontal"
+        android:layout_marginLeft="35px"
+        android:layout_marginRight="47px">
+
+        <TextView
+            android:layout_width="280px"
+            android:layout_height="26px"
+            android:text="@string/date"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+        <TextView
+            android:layout_width="10px"
+            android:layout_height="20px"
+            android:text="@string/str"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+    </TableRow>
+    <TableRow
+        android:layout_width="296px"
+        android:layout_height="26px"
+        android:layout_marginBottom="20px"
+        android:backgroundTint="@color/white"
+        android:orientation="horizontal"
+        android:layout_marginLeft="35px"
+        android:layout_marginRight="47px">
+
+        <TextView
+            android:layout_width="280px"
+            android:layout_height="26px"
+            android:text="@string/set"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+        <TextView
+            android:layout_width="10px"
+            android:layout_height="20px"
+            android:text="@string/str"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+    </TableRow>
+    <TableRow
+        android:layout_width="296px"
+        android:layout_height="26px"
+        android:layout_marginBottom="20px"
+        android:backgroundTint="@color/white"
+        android:layout_marginLeft="35px"
+        android:layout_marginRight="47px">
+        <TextView
+            android:layout_width="280px"
+            android:layout_height="26px"
+            android:text="@string/update"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+        <TextView
+            android:layout_width="10px"
+            android:layout_height="20px"
+            android:text="@string/str"
+            android:textColor="@color/white"
+            android:textSize="20px" />
+    </TableRow>
+</TableLayout>

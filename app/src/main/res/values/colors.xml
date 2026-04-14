@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fon">#60D394</color>
+    <color name="strelka">#FF9B85</color>
+    <color name="button">#AAF683</color>
+    <color name="text_label">#E5E5E5</color>
+    <color name="save_button">#AAF683</color>
+    <color name="delete_button">#EE6055</color>
+</resources>
